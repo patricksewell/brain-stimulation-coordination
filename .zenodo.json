@@ -1,0 +1,37 @@
+{
+  "title": "Replication package for \"Brain Stimulation Increases Strategic Risk-Taking and Coordination\"",
+  "upload_type": "dataset",
+  "description": "<p>Anonymized data, experimental materials, and R replication code for Sewell, Díez-Rodríguez, Soto-León, Apesteguia, and Oliviero, \"Brain Stimulation Increases Strategic Risk-Taking and Coordination.\" The package covers two double-blind, sham-controlled experiments in which transcranial static magnetic stimulation (tSMS) was applied over the left dorsolateral prefrontal cortex before participants played repeated coordination games. The code reproduces every table, figure, and statistic in the paper and its SI Appendix.</p><p>Code is released under the MIT License; data, materials, and outputs under CC BY 4.0 (see LICENSE and LICENSE-DATA).</p>",
+  "creators": [
+    {
+      "name": "Sewell, Patrick",
+      "affiliation": "Universitat Pompeu Fabra and BSE, Barcelona, Spain"
+    },
+    {
+      "name": "Díez-Rodríguez, Eva",
+      "affiliation": "FENNSI Group, Hospital Nacional de Parapléjicos, SESCAM, Toledo, Spain; Instituto de Investigación Sanitaria de Castilla-La Mancha, Toledo, Spain"
+    },
+    {
+      "name": "Soto-León, Vanesa",
+      "affiliation": "FENNSI Group, Hospital Nacional de Parapléjicos, SESCAM, Toledo, Spain; Instituto de Investigación Sanitaria de Castilla-La Mancha, Toledo, Spain"
+    },
+    {
+      "name": "Apesteguia, Jose",
+      "affiliation": "Universitat Pompeu Fabra and BSE, Barcelona, Spain; ICREA, Barcelona, Spain"
+    },
+    {
+      "name": "Oliviero, Antonio",
+      "affiliation": "FENNSI Group, Hospital Nacional de Parapléjicos, SESCAM, Toledo, Spain; Instituto de Investigación Sanitaria de Castilla-La Mancha, Toledo, Spain; Centre for Clinical Neuroscience, Hospital Los Madroños, Brunete (Madrid), Spain"
+    }
+  ],
+  "keywords": [
+    "strategic coordination",
+    "neuroeconomics",
+    "tSMS",
+    "dorsolateral prefrontal cortex",
+    "risk tolerance",
+    "replication package"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
