@@ -8,8 +8,6 @@ The study reports two sham-controlled, double-blind experiments in which transcr
 
 The R code in `code/` reproduces every table, figure and statistic in the paper and its SI Appendix from these data (see [Replication code](#replication-code)).
 
-**Correction to the SI Appendix.** Fig. S3d of the submitted SI Appendix shows Matching Pennies payoffs of +30 and −30. The payoffs used in Experiment 1 were +20 and −20: these were shown on the decision screens and paid in every session, as recorded in `exp1_choices.csv` (`game` = `MP`). No result in the paper or the SI Appendix depends on these values. The figure will be corrected in the next version of the SI Appendix.
-
 ## Contents
 
 ```
